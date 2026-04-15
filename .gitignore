@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# CSV (optional - if dataset is large or sensitive)
+*.csv
+
+# OS files
+.DS_Store
